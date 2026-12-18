@@ -73,7 +73,7 @@ a{color:inherit}h1,h2,h3{font-weight:400;margin:0}
    <div class="k">Бренд-стратег і маркетолог · 5+ років у SMM</div>
    <h1>Усі мої послуги<br>і продукти <i>в одному місці</i></h1>
    <p>Стратегії, ведення сторінок, навчання і застосунок для блогу. Обирай те, що підходить саме тобі зараз, а якщо не знаєш, з чого почати, просто напиши мені</p>
-   <div class="row"><a class="btn dk" href="#services">Подивитись послуги</a><a class="btn" href="#learn">Навчання</a></div>
+   <div class="row"><a class="btn dk" href="#services">Подивитись послуги</a><a class="btn" href="#guide">Безкоштовний гайд</a></div>
   </div>
   <div class="ph"><img src="img/alena.jpg" alt="Alena Solovejko"></div>
  </div>
@@ -83,6 +83,53 @@ a{color:inherit}h1,h2,h3{font-weight:400;margin:0}
   <div><b>8M+</b><span>переглядів рілс за моєю методологією</span></div>
   <div><b>$7 500</b><span>запуск експерта з нуля за 4 тижні</span></div>
  </div></div>
+</section>
+
+<style>
+.gd{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.gd .side{display:grid;gap:18px;align-content:start;justify-items:start}
+.gd .side h2{font:400 clamp(32px,4.4vw,50px)/1.08 "Playfair Display",serif}.gd .side h2 i{font-style:italic}
+.gd .side p{color:var(--soft);margin:0}
+.gd .side ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.gd .side li{padding-left:18px;position:relative}.gd .side li::before{content:"";position:absolute;left:0;top:.75em;width:7px;height:1px;background:var(--ink)}
+.gd .lbl{font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:99px;padding:3px 11px}
+.gd form{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;display:grid;gap:14px}
+.gd label,.gd .grp>span{display:grid;gap:6px;font-size:14px;color:var(--soft)}
+.gd input{font:300 16px "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 14px;min-height:48px;width:100%}
+.gd input:focus{outline:2px solid var(--ink);outline-offset:1px}
+.gd .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gd .grp{display:grid;gap:10px}
+.gd .chips{display:flex;flex-wrap:wrap;gap:8px}
+.gd .chips button{font:300 14.5px "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.gd .chips button.sel{background:var(--inv);color:var(--onv);border-color:var(--inv)}
+.gd .grp .other{display:none}.gd .grp.oth .other{display:block}
+.gd .grp>.msg{font-size:13px;color:#b3261e;display:none}.gd .grp.bad>.msg{display:block}
+.gd .bad input,.gd input.bad{border-color:#b3261e}
+.gd .hp{position:absolute;left:-9999px}
+.gd .consent{font-size:13px;color:var(--soft);margin:4px 0 0}
+.gd .ok{display:none;gap:14px;justify-items:start}
+.gd form.sent .ok{display:grid}.gd form.sent>*:not(.ok){display:none}
+.gd .ok h3{font:400 30px/1.15 "Playfair Display",serif}.gd .ok h3 i{font-style:italic}.gd .ok p{margin:0;color:var(--soft)}
+.gd .err{display:none;color:#b3261e;font-size:14px}
+@media(max-width:800px){.gd{grid-template-columns:1fr}.gd .two{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="guide">
+ <div class="w gd">
+  <div class="side"><span class="lbl">Безкоштовно</span><h2>Гайд <i>по сценаріях</i></h2><p>Як знімати живі рілс для особистого експертного блогу без сценаріїв слово в&nbsp;слово. Заповни коротку анкету, і&nbsp;гайд відкриється тут&nbsp;же</p>
+   <ul><li>Картка живого рілса замість сценарію</li><li>Питання, які треба собі задати перед&nbsp;зйомкою</li><li>Хуки і чек-лист перед публікацією</li></ul></div>
+  <form id="gform" novalidate>
+   <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off">
+   <div class="two"><label>Ім’я *<input name="name" required autocomplete="given-name" placeholder="Як до тебе звертатися?"></label><label>Email *<input name="email" type="email" required autocomplete="email" placeholder="you@mail.com"></label></div>
+   <div class="two"><label>Телефон (Telegram / Viber) *<input name="phone" type="tel" required autocomplete="tel" placeholder="+380"></label><label>Instagram *<input name="instagram" required placeholder="@твій_нік"></label></div>
+   <div class="grp" data-group="niche"><span>Чим ти займаєшся? * Можна обрати кілька</span><div class="chips"><button type="button">SMM</button><button type="button">Контент і рілс</button><button type="button">Дизайн</button><button type="button">Таргет</button><button type="button">Експерт, свої послуги</button><button type="button">Тільки хочу почати блог</button><button type="button" data-other>Інше</button></div><input class="other" placeholder="Напиши свій варіант" aria-label="Свій варіант"><span class="msg">Обери хоча б один варіант</span></div>
+   <div class="grp" data-group="want"><span>Що ти хочеш отримати? * Можна обрати кілька</span><div class="chips"><button type="button">Запустити свій продукт</button><button type="button">Заробляти більше без нових клієнтів</button><button type="button">Щоб блог приводив клієнтів</button><button type="button">Підняти ціни</button><button type="button">Почати вести блог</button><button type="button" data-other>Інше</button></div><input class="other" placeholder="Напиши свій варіант" aria-label="Свій варіант"><span class="msg">Обери хоча б один варіант</span></div>
+   <div class="grp" data-group="stop"><span>Що тобі зараз заважає? * Можна обрати кілька</span><div class="chips"><button type="button">Немає часу</button><button type="button">Не знаю, що продати</button><button type="button">Страшно підняти ціну</button><button type="button">Мало підписників</button><button type="button">Не знаю, з чого почати</button><button type="button" data-other>Інше</button></div><input class="other" placeholder="Напиши свій варіант" aria-label="Свій варіант"><span class="msg">Обери хоча б один варіант</span></div>
+   <p class="consent">Натискаючи кнопку, ти погоджуєшся отримувати від мене листи й повідомлення. Твої дані я нікому не передаю, а відписатися можна будь-коли</p>
+   <button class="btn dk" type="submit" id="gbtn">Отримати гайд</button>
+   <span class="err" id="gerr">Щось пішло не так. Спробуй ще раз або напиши мені в директ</span>
+   <div class="ok"><h3>Гайд <i>твій!</i></h3><p>Відкривай і зберігай собі посилання, щоб не загубити</p><a class="btn dk" href="https://aleneasolovejko.github.io/masterclass/guide/" target="_blank" rel="noopener">Відкрити гайд</a></div>
+  </form>
+ </div>
 </section>
 
 <style>
@@ -204,7 +251,7 @@ footer a{text-decoration:none}
 {
 const DM='https://ig.me/m/aleneasolovejko';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const card=x=>{const f=x.f!==undefined;const href=f?'#form':(x.u||DM);const ext=f?'':' target="_blank" rel="noopener"';return `<article class="it${x.dark?' dkc':''}${x.wide?' wide':''}">${x.lbl?`<span class="lbl">${esc(x.lbl)}</span>`:''}<div class="tp"><h3>${esc(x.t)}</h3>${x.p?`<span class="pr">${esc(x.p)}</span>`:''}</div><p>${esc(x.d)}</p>${x.li?`<ul>${x.li.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}<a class="btn" href="${href}"${ext}${f?` data-want="${esc(x.f||x.t)}"`:''}>${esc(x.b||'Залишити заявку')}</a></article>`};
+const card=x=>{const f=x.f!==undefined;const href=f?'#form':(x.u||DM);const ext=(f||href[0]==='#')?'':' target="_blank" rel="noopener"';return `<article class="it${x.dark?' dkc':''}${x.wide?' wide':''}">${x.lbl?`<span class="lbl">${esc(x.lbl)}</span>`:''}<div class="tp"><h3>${esc(x.t)}</h3>${x.p?`<span class="pr">${esc(x.p)}</span>`:''}</div><p>${esc(x.d)}</p>${x.li?`<ul>${x.li.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}<a class="btn" href="${href}"${ext}${f?` data-want="${esc(x.f||x.t)}"`:''}>${esc(x.b||'Залишити заявку')}</a></article>`};
 const SVC=[
  {t:'Консультація',p:'від $100',d:'Одна зустріч під твій конкретний запит: розбираємо ситуацію і вирішуємо, що робити далі',li:['$100: відповідаю на твій запит','$200: запит, аналіз профілю і того, що вже було зроблено'],f:'',b:'Записатися'},
  {t:'Стратегія',p:'$449–$2 500',d:'Система для блогу, який продає твої послуги і продукти: від разової стратегії до стратегії зі стилем і супроводом',li:['Розпаковка і позиціонування','Контент-стратегія і формати для тесту','Стиль і супровід у дорожчих пакетах'],f:'',b:'Обговорити стратегію',dark:1},
@@ -221,6 +268,7 @@ const LRN=[
 const PRD=[
  {lbl:'Застосунок',t:'ob.content',p:'від $0',d:'Блогінг для творчих людей без знання маркетингу: AI-помічники, планер для людей з РДУГ, записані уроки і сад, який росте разом з тобою',li:['Free: безкоштовно назавжди','Starter: $9 / міс','Professional: $19 / міс'],u:'https://aleneasolovejko.github.io/marketing-os/',b:'Відкрити ob.content',dark:1},
  {lbl:'Гайд',t:'Сценарій на мільйон',p:'$15',d:'Повний гайд про сценарії рілс: 130 хуків, тригери, конструктор сценарію і готові сценарії, щоб відео ставали вірусними і приводили клієнтів',f:'Гайд «Сценарій на мільйон»',b:'Купити гайд'},
+ {lbl:'Безкоштовно',t:'Гайд по сценаріях',d:'Як знімати живі рілс для особистого блогу без сценаріїв слово в слово: картка рілса, питання перед зйомкою і чек-лист',u:'#guide',b:'Отримати гайд'},
  {lbl:'Безкоштовно',t:'Стаття про формати рілс',d:'Безкоштовна стаття про формати рілс і про те, як обрати свої, щоб блог приводив клієнтів',u:'https://aleneasolovejko.github.io/masterclass/stattya/',b:'Читати статтю'},
  {lbl:'Для команд',t:'Сайт з вакансіями',p:'$25 / 3 міс',d:'Розмісти вакансію, якщо шукаєш у команду SMM-спеціаліста, дизайнера, монтажера чи контент-мейкера',f:'Вакансія на сайті',b:'Розмістити вакансію'},
  {lbl:'Скоро',t:'Паперовий планер, картки дня і мерч',p:'$20–$45',d:'Речі, які допомагають вести блог і планувати день без провини. Залиш заявку, і я напишу, щойно вони з’являться',f:'Планер, картки, мерч',b:'Хочу першою'},
@@ -232,13 +280,28 @@ const OPTS=['Не знаю, що обрати',...SVC.map(x=>x.t),'Інтен�
 const sel=document.getElementById('want');sel.innerHTML=OPTS.map(o=>`<option>${esc(o)}</option>`).join('');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-want]');if(a){const v=a.dataset.want;if(![...sel.options].some(o=>o.value===v))sel.insertAdjacentHTML('beforeend',`<option>${esc(v)}</option>`);sel.value=v;setTimeout(()=>document.querySelector('#lead input[name=name]').focus({preventScroll:true}),600)}});
 const URL_='https://script.google.com/macros/s/AKfycby4l4lFb8Kx6nAaI1gtL_7wlZMt9aUH4E2l4_PI6FtZC1uxc6t5I9H2OXniGjUb-VCA/exec';
+
+{
+const gf=document.getElementById('gform');
+gf.querySelectorAll('.grp').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('.chips button');if(!b)return;b.classList.toggle('sel');if(b.hasAttribute('data-other')){g.classList.toggle('oth',b.classList.contains('sel'));if(b.classList.contains('sel'))g.querySelector('.other').focus()}g.classList.remove('bad')}));
+const val=n=>{const g=gf.querySelector('.grp[data-group="'+n+'"]');const sel=[...g.querySelectorAll('.chips button.sel')];const v=sel.filter(b=>!b.hasAttribute('data-other')).map(b=>b.textContent);const oth=sel.some(b=>b.hasAttribute('data-other'));const ot=g.querySelector('.other').value.trim();let m='';if(!sel.length)m='Обери хоча б один варіант';else if(oth&&!ot)m='Напиши свій варіант';if(oth&&ot)v.push(ot);g.querySelector('.msg').textContent=m;g.classList.toggle('bad',!!m);return{ok:!m,v:v.join(', '),g}};
+try{if(localStorage.getItem('guide_ok'))gf.classList.add('sent')}catch(_){}
+gf.addEventListener('submit',async e=>{e.preventDefault();document.getElementById('gerr').style.display='none';let ok=true;
+ gf.querySelectorAll('[required]').forEach(f=>{const bad=!f.value.trim()||(f.type==='email'&&!/^\S+@\S+\.\S+$/.test(f.value));f.classList.toggle('bad',bad);if(bad&&ok){ok=false;f.focus()}});
+ const n=val('niche'),w=val('want'),st=val('stop');[n,w,st].forEach(m=>{if(!m.ok){if(ok)m.g.scrollIntoView({behavior:'smooth',block:'center'});ok=false}});
+ if(!ok||gf.company.value)return;const f=Object.fromEntries(new FormData(gf).entries());
+ const d={type:'services',name:f.name.trim(),contact:f.instagram.trim()+' · '+f.phone.trim(),email:f.email.trim(),want:'Гайд по сценаріях (безкоштовно)',task:'Чим займається: '+n.v+' · Хоче: '+w.v+' · Заважає: '+st.v,page:location.href};
+ const b=document.getElementById('gbtn');b.disabled=true;b.textContent='Надсилаю…';
+ try{const r=await fetch(URL_,{method:'POST',body:JSON.stringify(d)});const o=await r.json().catch(()=>({ok:true}));if(o&&o.ok===false)throw 0;try{localStorage.setItem('guide_ok','1')}catch(_){}gf.classList.add('sent');gf.scrollIntoView({behavior:'smooth',block:'center'})}
+ catch(_){b.disabled=false;b.textContent='Отримати гайд';document.getElementById('gerr').style.display='block'}});
+}
 const lead=document.getElementById('lead');
 lead.addEventListener('submit',async e=>{e.preventDefault();const f=new FormData(lead);const d=Object.fromEntries(f.entries());
  if(!d.name.trim()||!d.contact.trim()){(d.name.trim()?lead.contact:lead.name).focus();return}
  d.type='services';d.page=location.href;const b=document.getElementById('sbtn');b.disabled=true;b.textContent='Надсилаю…';
  try{await fetch(URL_,{method:'POST',body:JSON.stringify(d)})}catch(_){}
  lead.classList.add('sent')});
-const S=[['services','Послуги'],['learn','Навчання'],['products','Продукти'],['form','Заявка'],['how','Як почати'],['contacts','Контакти']];
+const S=[['guide','Гайд'],['services','Послуги'],['learn','Навчання'],['products','Продукти'],['form','Заявка'],['how','Як почати'],['contacts','Контакти']];
 const links=S.map(([id,l])=>`<a href="#${id}" data-id="${id}">${l}</a>`).join('');
 document.getElementById('nav').innerHTML=links;document.getElementById('mnav').innerHTML=links;
 const all=[...document.querySelectorAll('[data-id]')];
