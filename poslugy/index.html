@@ -287,7 +287,7 @@ gf.addEventListener('submit',async e=>{e.preventDefault();document.getElementByI
  gf.querySelectorAll('[required]').forEach(f=>{const bad=!f.value.trim()||(f.type==='email'&&!/^\S+@\S+\.\S+$/.test(f.value));f.classList.toggle('bad',bad);if(bad&&ok){ok=false;f.focus()}});
  const n=val('niche'),w=val('want'),st=val('stop');[n,w,st].forEach(m=>{if(!m.ok){if(ok)m.g.scrollIntoView({behavior:'smooth',block:'center'});ok=false}});
  if(!ok||gf.company.value)return;const f=Object.fromEntries(new FormData(gf).entries());
- const d={name:f.name.trim(),email:f.email.trim(),phone:f.phone.trim(),instagram:f.instagram.trim(),niche:n.v,q_expect:'Гайд по сценаріях · Хоче: '+w.v+' · Заважає: '+st.v,page:location.href};
+ const d={type:'services',name:f.name.trim(),email:f.email.trim(),phone:f.phone.trim(),instagram:f.instagram.trim(),niche:n.v,want:'Гайд по сценаріях (безкоштовно)',task:'Хоче: '+w.v+' · Заважає: '+st.v,page:location.href};
  const b=document.getElementById('gbtn');b.disabled=true;b.textContent='Надсилаю…';
  try{const r=await fetch(URL_,{method:'POST',body:JSON.stringify(d)});const o=await r.json().catch(()=>({ok:true}));if(o&&o.ok===false)throw 0;try{localStorage.setItem('guide_ok','1')}catch(_){}gf.classList.add('sent');gf.scrollIntoView({behavior:'smooth',block:'center'})}
  catch(_){b.disabled=false;b.textContent='Отримати гайд';document.getElementById('gerr').style.display='block'}});
